@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA9D4109-311F-2B56-FB2B-A1EA7490DA8D}|Vista\\Vista.csproj|c:\\users\\roman\\source\\repos\\ejemplocrud_veronicap\\vista\\nuevo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA9D4109-311F-2B56-FB2B-A1EA7490DA8D}|Vista\\Vista.csproj|solutionrelative:vista\\nuevo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA9D4109-311F-2B56-FB2B-A1EA7490DA8D}|Vista\\Vista.csproj|c:\\users\\roman\\source\\repos\\ejemplocrud_veronicap\\vista\\nuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA9D4109-311F-2B56-FB2B-A1EA7490DA8D}|Vista\\Vista.csproj|solutionrelative:vista\\nuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA9D4109-311F-2B56-FB2B-A1EA7490DA8D}|Vista\\Vista.csproj|c:\\users\\roman\\source\\repos\\ejemplocrud_veronicap\\vista\\editar.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA9D4109-311F-2B56-FB2B-A1EA7490DA8D}|Vista\\Vista.csproj|solutionrelative:vista\\editar.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA9D4109-311F-2B56-FB2B-A1EA7490DA8D}|Vista\\Vista.csproj|C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\vista\\nuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA9D4109-311F-2B56-FB2B-A1EA7490DA8D}|Vista\\Vista.csproj|solutionrelative:vista\\nuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA9D4109-311F-2B56-FB2B-A1EA7490DA8D}|Vista\\Vista.csproj|c:\\users\\roman\\source\\repos\\ejemplocrud_veronicap\\vista\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA9D4109-311F-2B56-FB2B-A1EA7490DA8D}|Vista\\Vista.csproj|solutionrelative:vista\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA9D4109-311F-2B56-FB2B-A1EA7490DA8D}|Vista\\Vista.csproj|C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\vista\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA9D4109-311F-2B56-FB2B-A1EA7490DA8D}|Vista\\Vista.csproj|solutionrelative:vista\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA9D4109-311F-2B56-FB2B-A1EA7490DA8D}|Vista\\Vista.csproj|c:\\users\\roman\\source\\repos\\ejemplocrud_veronicap\\vista\\editar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA9D4109-311F-2B56-FB2B-A1EA7490DA8D}|Vista\\Vista.csproj|solutionrelative:vista\\editar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA9D4109-311F-2B56-FB2B-A1EA7490DA8D}|Vista\\Vista.csproj|C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\vista\\editar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FA9D4109-311F-2B56-FB2B-A1EA7490DA8D}|Vista\\Vista.csproj|solutionrelative:vista\\editar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA9D4109-311F-2B56-FB2B-A1EA7490DA8D}|Vista\\Vista.csproj|c:\\users\\roman\\source\\repos\\ejemplocrud_veronicap\\vista\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA9D4109-311F-2B56-FB2B-A1EA7490DA8D}|Vista\\Vista.csproj|solutionrelative:vista\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Nuevo.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\Vista\\Nuevo.Designer.cs",
+              "RelativeDocumentMoniker": "Vista\\Nuevo.Designer.cs",
+              "ToolTip": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\Vista\\Nuevo.Designer.cs",
+              "RelativeToolTip": "Vista\\Nuevo.Designer.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAYwGoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T20:54:38.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Nuevo.cs",
+              "DocumentMoniker": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\Vista\\Nuevo.cs",
+              "RelativeDocumentMoniker": "Vista\\Nuevo.cs",
+              "ToolTip": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\Vista\\Nuevo.cs",
+              "RelativeToolTip": "Vista\\Nuevo.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T20:53:26.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Editar.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\Vista\\Editar.Designer.cs",
+              "RelativeDocumentMoniker": "Vista\\Editar.Designer.cs",
+              "ToolTip": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\Vista\\Editar.Designer.cs",
+              "RelativeToolTip": "Vista\\Editar.Designer.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAYwGEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T04:02:59.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Nuevo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\Vista\\Nuevo.cs",
+              "RelativeDocumentMoniker": "Vista\\Nuevo.cs",
+              "ToolTip": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\Vista\\Nuevo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vista\\Nuevo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T00:20:47.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\Vista\\Form1.cs",
+              "RelativeDocumentMoniker": "Vista\\Form1.cs",
+              "ToolTip": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\Vista\\Form1.cs",
+              "RelativeToolTip": "Vista\\Form1.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAswFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T20:31:40.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\Vista\\Form1.cs",
+              "RelativeDocumentMoniker": "Vista\\Form1.cs",
+              "ToolTip": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\Vista\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vista\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T02:41:25.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Editar.cs",
+              "DocumentMoniker": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\Vista\\Editar.cs",
+              "RelativeDocumentMoniker": "Vista\\Editar.cs",
+              "ToolTip": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\Vista\\Editar.cs",
+              "RelativeToolTip": "Vista\\Editar.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwC0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T20:30:13.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Editar.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\Vista\\Editar.cs",
+              "RelativeDocumentMoniker": "Vista\\Editar.cs",
+              "ToolTip": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\Vista\\Editar.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vista\\Editar.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T20:30:10.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\Vista\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Vista\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\roman\\source\\repos\\EjemploCrud_VeronicaP\\Vista\\Form1.Designer.cs",
+              "RelativeToolTip": "Vista\\Form1.Designer.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAYwB4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T20:32:22.25Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
